@@ -1,0 +1,7 @@
+.git
+.gitignore
+node_modules
+npm-debug.log
+coverage
+.vscode
+.DS_Store
